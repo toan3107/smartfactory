@@ -1,6 +1,6 @@
 # TRIFOR
 
-Implementation of **TRIFOR: Operational Action Ranking for Smart Factories with Imperfect Digital Twins**.
+Implementation of **TRIFOR**.
 
 TRIFOR ranks candidate interventions using regional production-line context,
 cross-action interaction, and imperfect digital-twin evidence.

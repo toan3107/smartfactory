@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use TRIFOR, please cite this software."
 type: software
-title: "TRIFOR: Operational Action Ranking for Smart Factories with Imperfect Digital Twins"
+title: "TRIFOR"
 version: 0.1.0
 date-released: 2026-12-20
 repository-code: "https://github.com/toan3107/smartfactory"

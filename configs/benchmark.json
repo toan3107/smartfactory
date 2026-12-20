@@ -1,0 +1,21 @@
+{
+  "benchmark_seed": 42,
+  "station_config": "configs/bosch_52stations.json",
+  "candidate_count": 5,
+  "horizon_hours": 72,
+  "warmup_hours": 8,
+  "splits": {
+    "train": {"scenarios": 1600, "stream": "train"},
+    "checkpoint": {"scenarios": 600, "stream": "checkpoint_six_v8"},
+    "development": {"scenarios": 1000, "stream": "development_six_v8"},
+    "test": {"scenarios": 1000, "stream": "test_six_v8"}
+  },
+  "nominal_twin_mismatch": 0.3,
+  "evaluation_mismatches": [0.15, 0.3, 0.45],
+  "training_twin_views": 3,
+  "training_view_perturbation": 0.12,
+  "training_twin_replications": 9,
+  "evaluation_twin_replications": 1,
+  "training_reference_replications": 64,
+  "evaluation_reference_replications": 128
+}

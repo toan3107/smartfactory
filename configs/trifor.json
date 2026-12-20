@@ -1,0 +1,48 @@
+{
+  "model": {
+    "name": "TRIFOR",
+    "neighborhood_depth": 3,
+    "regional_width": 48,
+    "context_width": 64,
+    "interaction_width": 64,
+    "station_embedding_width": 16,
+    "context_hidden_widths": [128, 64],
+    "utility_head_hidden_widths": [96, 64],
+    "activation": "GELU",
+    "interaction_gate_initial_bias": -2.0,
+    "fusion_gate_initial_bias": 3.0
+  },
+  "fixed_numerics": {
+    "huber_delta": 1.0,
+    "preference_temperature": 0.05,
+    "ranking_temperature": 0.5,
+    "pair_weight_cap": 3.0,
+    "loss_epsilon": 0.000001,
+    "neighborhood_epsilon": 0.00000001,
+    "utility_scale_floor": 1.0
+  },
+  "training": {
+    "seed": 42,
+    "epochs": 80,
+    "members": 5,
+    "learning_rate": 0.001,
+    "weight_decay": 0.001,
+    "batch_scenarios": 64,
+    "gradient_clip": 5.0,
+    "patience": 20,
+    "min_improvement": 0.00001,
+    "feature_scale_floor": 0.03,
+    "threads": 2
+  },
+  "loss_weights": {
+    "center": 1.0,
+    "ranking": 0.25,
+    "consistency": 0.1,
+    "twin": 0.05
+  },
+  "prefix_sampling": {
+    "minimal": 0.5,
+    "shared_uniform": 0.25,
+    "independent_uniform": 0.25
+  }
+}

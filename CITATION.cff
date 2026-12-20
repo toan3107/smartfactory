@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use TRIFOR, please cite this software."
+type: software
+title: "TRIFOR: Operational Action Ranking for Smart Factories with Imperfect Digital Twins"
+version: 0.1.0
+date-released: 2026-12-20
+repository-code: "https://github.com/toan3107/smartfactory"
+license: MIT
+authors:
+  - family-names: Pham
+    given-names: Sy Toan
+  - name: Quang-Anh N. D.
+  - family-names: Tran
+    given-names: Anh Duong
+  - family-names: Nguyen
+    given-names: Duc Trung
+  - family-names: Le
+    given-names: Minh Duc
+  - family-names: Nguyen
+    given-names: Huan Xuan
